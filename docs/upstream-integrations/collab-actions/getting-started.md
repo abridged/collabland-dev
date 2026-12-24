@@ -11,16 +11,14 @@ sidebar_position: 1
 To get started, use any of the Collab Action templates we provide on GitHub:
 
 1. [Express Action template](https://github.com/abridged/collabland-action-express)
-2. [Loopback Action template](https://github.com/abridged/collabland-hello-action/)
-3. [Python Action template](https://github.com/abridged/collabland-action-fastapi)
+2. [Python Action template](https://github.com/abridged/collabland-action-fastapi)
 
 If you don't want to use a template, you can create your own Collab Action from scratch. Check out [Build a Custom Collab Action](/docs/upstream-integrations/collab-actions/build-a-custom-action) for detailed instructions.
 
 ### OSS Miniapp Examples
-If you would prefer to get some insights or explore the implementation details of some existing miniapps, here are a few repositories to get you started:
+If you would prefer to get some insights or explore the implementation details of some existing miniapps, here is a repository to get you started:
 
 1. [Huddle01](https://github.com/Huddle01/collabland-huddle01-mini-app)
-2. [Token Price]( https://github.com/abridged/collabland-token-price-action)
 
 ## Prerequisites
 

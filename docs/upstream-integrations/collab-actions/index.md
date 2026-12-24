@@ -63,9 +63,8 @@ Developers can build Actions for Discord commands such as slash commands, popup 
 
 ## Examples and Resources
 
-We have three example Collab Action templates for you to consider:
+We have two example Collab Action templates for you to consider:
 
-- [Loopback Hello Action template](https://github.com/abridged/collabland-hello-action)
 - [Express Action template](https://github.com/abridged/collabland-action-express)
 - [Python Action template](https://github.com/abridged/collabland-action-fastapi)
 

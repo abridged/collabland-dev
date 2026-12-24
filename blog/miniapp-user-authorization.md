@@ -17,7 +17,7 @@ The success of this feature and the requests from our developers have led us to 
 
 ### How it works
 
-[Collab.Land](http://collab.land/) miniapps are built using [Collab Actions](https://docs.collab.land/docs/upstream-integrations/collab-actions/), which are pre-built templates designed to streamline the miniapp creation process. These templates come with essential functionalities like signature verification built-in. The [hello-action example](https://github.com/abridged/collabland-hello-action) serves as a prime example of how Collab Actions operate.
+[Collab.Land](http://collab.land/) miniapps are built using [Collab Actions](https://docs.collab.land/docs/upstream-integrations/collab-actions/), which are pre-built templates designed to streamline the miniapp creation process. These templates come with essential functionalities like signature verification built-in. The hello-action example serves as a prime example of how Collab Actions operate.
 
 When you run the Action locally, users can execute a slash command and provide a name as a parameter. The Action sends this provided name to Collab.Land, which processes the request and responds with a greeting.
 
@@ -98,6 +98,6 @@ buildUserPermissionMessage(
 
 The modal contains a message explaining what data you want access to. Once the user grants permission, you can use the Collab.Land API to access their data and build your miniapp accordingly.
 
-All of this functionality is already integrated into the `hello-action` example repository, ready for you to clone and explore as you see fit. With these recent updates, you can now create miniapps that offer user-specific interactions, access user profiles, connected wallets, and communities.
+With these recent updates, you can now create miniapps that offer user-specific interactions, access user profiles, connected wallets, and communities.
 
-Get started from [the repo here](https://github.com/abridged/collabland-hello-action).
+Get started with the [Collab Actions docs](https://docs.collab.land/docs/upstream-integrations/collab-actions/).
