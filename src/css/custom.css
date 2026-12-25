@@ -114,7 +114,7 @@ div[data-kapa-widget] {
   color: #f5f1e6 !important;
   border: 2px solid transparent !important;
   border-radius: 25px !important;
-  padding: 12px 20px !important;
+  padding: 12px 20px 12px 38px !important; /* room for the search icon */
   font-size: 14px !important;
   width: 250px !important;
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;

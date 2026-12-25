@@ -140,7 +140,8 @@ Telegram does not allow access to _some_ topics within a group. **Members can ei
 
 :::
 
-<details> <summary> Can I use Collab.Land to gate only a topic chat in Telegram? </summary>
+<details>
+<summary>Can I use Collab.Land to gate only a topic chat in Telegram?</summary>
 
 No. Token gating in Telegram only works for whole groups, it does not allow token gating [topics](https://telegram.org/blog/topics-in-groups-collectible-usernames#topics-in-groups), [channels](https://telegram.org/tour/channels), or bots.
 
