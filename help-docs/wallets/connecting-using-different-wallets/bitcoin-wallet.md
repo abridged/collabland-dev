@@ -5,7 +5,7 @@ id: btc-wallets
 sidebar_label: Bitcoin
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/opensea-auth.gif';
+import img1 from '@site/static/img/tutorial/wallets/opensea-auth.webp';
 
 Use these Bitcoin wallets to join the Bitcoin-gated Collab.Land communities of your choice.
 

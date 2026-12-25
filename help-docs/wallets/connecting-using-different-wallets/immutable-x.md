@@ -3,8 +3,8 @@ sidebar_position: 6
 title: Immutable X
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/immutablex-verfy.gif';
-import img2 from '@site/static/img/tutorial/wallets/immutablex-token.gif';
+import img1 from '@site/static/img/tutorial/wallets/immutablex-verfy.webp';
+import img2 from '@site/static/img/tutorial/wallets/immutablex-token.webp';
 
 ### Immutable X verification guide
 

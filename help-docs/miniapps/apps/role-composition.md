@@ -3,8 +3,8 @@ sidebar_position: 1
 title: Role Composition
 ---
 
-import img1 from '@site/static/img/tutorial/marketplace/role-composition.gif';
-import img2 from '@site/static/img/tutorial/marketplace/role-composition2.gif';
+import img1 from '@site/static/img/tutorial/marketplace/role-composition.webp';
+import img2 from '@site/static/img/tutorial/marketplace/role-composition2.webp';
 
 You can create complex role assignments that take into account multiple factors using the Role Composition miniapp; for example, requiring possession of both a fungible token and a non-fungible token for access to a role. Additionally, you can use multiple TGRs or manually assigned roles to create your final composed role. For example, you can require a member to hold NFTs from different collections and/or tokens on different blockchains.
 

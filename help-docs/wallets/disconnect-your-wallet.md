@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Disconnect your wallet
 ---
 import styles from '../../src/css/custom.css'
-import img1 from '@site/static/img/tutorial/wallets/disconnect-wallet.gif';
+import img1 from '@site/static/img/tutorial/wallets/disconnect-wallet.webp';
 
 Easily disconnect your wallet from all Collab.Land-managed communities by following the steps below.
 

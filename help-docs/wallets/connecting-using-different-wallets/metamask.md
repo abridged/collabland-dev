@@ -3,7 +3,7 @@ sidebar_position: 9
 title: Metamask
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/verify-metamask2.gif';
+import img1 from '@site/static/img/tutorial/wallets/verify-metamask2.webp';
 
 ## MetaMask verification guide
 

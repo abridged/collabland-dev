@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Add the Collab.Land bot to your server
 ---
 
-import img1 from '@site/static/img/tutorial/bot-discord/add-the-bot.gif';
+import img1 from '@site/static/img/tutorial/bot-discord/add-the-bot.webp';
 
 
 
