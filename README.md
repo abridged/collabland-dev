@@ -1,43 +1,27 @@
-# Website
+# collabland-dev
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+Source of the Collab.Land help docs at https://docs.collab.land, built with
+[Docusaurus 2](https://docusaurus.io/).
 
-### Installation
+## What is published
 
-```
-$ yarn install
-```
+Only `help-docs/` (served under `/help-docs/`), with its sidebar in
+`sidebars-help-docs.js`. The home page and custom components are in `src/`,
+images and other static files in `static/` (served from `/`).
 
-### Local Development
+## Local development
 
-```
-$ yarn start
-```
+Use Node 20 (`.nvmrc`) and yarn 1 (`yarn.lock` is the only lockfile).
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```
-$ yarn build
+```sh
+yarn install --frozen-lockfile
+yarn start   # dev server on http://localhost:3000
+yarn build   # static site in build/; fails on broken links
+yarn serve   # serve the build locally
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Deploys
 
-### Deployment
-
-Using SSH:
-
-```
-$ USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```
-$ GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
-
-<!-- test text -->
+Cloudflare Pages (project `collabland-dev`) builds every push. A push to `main`
+goes live on docs.collab.land; other branches get preview URLs. The GitHub
+Actions `Build` workflow runs the same build on every pull request.
