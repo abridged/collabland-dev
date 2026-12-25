@@ -2,7 +2,6 @@
 sidebar_position: 13
 title: Verify your wallet
 ---
-import styles from '../../src/css/custom.css'
 import img1 from '@site/static/img/tutorial/wallets/first-time-sign.png';
 import img2 from '@site/static/img/tutorial/wallets/verify-wallet.png';
 import img3 from '@site/static/img/tutorial/wallets/connect-first-time.gif';
@@ -19,7 +18,7 @@ You can watch a [tutorial video for verifying a new wallet](https://www.youtube.
   <img  src={img3} alt="Connect for the first time" />
 </div>
 
-To verify with a new wallet, click on the "Let's Go" button. You will be directed to a page where you will choose your wallet from the [available options](#supported-wallets).
+To verify with a new wallet, click on the "Let's Go" button. You will be directed to a page where you will choose your wallet from the [available options](/help-docs/key-features/supported-blockchains-wallets#supported-wallets).
 
 If this is the first time you are connecting a wallet to your account, you will be required to sign a message. This signature is necessary to confirm your ownership of the wallet and ensure the security of your funds. After the first time, you can verify an already connected wallet without having to sign a message.
 

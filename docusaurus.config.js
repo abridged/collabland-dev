@@ -1,7 +1,8 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const darkCodeTheme = require('prism-react-renderer/themes/dracula');
+const {themes} = require('prism-react-renderer');
+const darkCodeTheme = themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -11,7 +12,12 @@ const config = {
   url: 'https://docs.collab.land',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
   favicon: 'img/favicon.ico',
 
   organizationName: 'abridged',
@@ -76,6 +82,8 @@ const config = {
         indexBlog: false,
         indexPages: false,
         docsRouteBasePath: ['help-docs'],
+        docsDir: ['help-docs'],
+        docsPluginIdForPreferredVersion: 'help-docs',
       },
     ],
     [
