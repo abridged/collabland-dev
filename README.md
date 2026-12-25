@@ -11,11 +11,11 @@ images and other static files in `static/` (served from `/`).
 
 ## Local development
 
-Use Node 22 (`.nvmrc`) and yarn 1, pinned by `packageManager` in `package.json`
-(`yarn.lock` is a yarn 1 lockfile; yarn 4 fails on it).
+Use Node 22 (`.nvmrc`) and Yarn 4.9.1, pinned by `packageManager` in
+`package.json`. Run `corepack enable` once so `yarn` picks that version.
 
 ```sh
-yarn install --frozen-lockfile
+yarn install
 yarn start   # dev server on http://localhost:3000
 yarn build   # static site in build/; fails on broken links
 yarn serve   # serve the build locally

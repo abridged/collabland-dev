@@ -21,7 +21,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: yarn
-      - run: yarn install --frozen-lockfile
+      # yarn 4.9.1 from package.json "packageManager"
+      - run: corepack enable
+      - run: yarn install --immutable
       # Fails on broken links (onBrokenLinks: 'throw' in docusaurus.config.js).
       - run: yarn build
