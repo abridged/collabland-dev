@@ -13,7 +13,7 @@ The Snapshot app allows you to receive notifications in your DAO or communities 
 2. Click on Snapshot on the left side of your screen
 3. Click on the "Subscribe to a space" button
 4. Enter the space name as it appears in the Snapshot url
-    - Ex: <https://snapshot.org/#/example.eth>
+    - Ex: `https://snapshot.org/#/example.eth`
     - In the above example, the space name would be example.eth
 5. Select the Discord channel where you would like to receive notifications from the dropdown list
 
