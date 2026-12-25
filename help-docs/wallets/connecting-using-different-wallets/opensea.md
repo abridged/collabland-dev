@@ -3,7 +3,7 @@ sidebar_position: 10
 title: OpenSea
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/opensea-auth.gif';
+import img1 from '@site/static/img/tutorial/wallets/opensea-auth.webp';
 
 Marketplace Auth is the next wave of authentication strategies in web3. Marketplace authentication is when the user verifies their identity through a marketplace profile which they use for everyday NFT transactions and trading.
 

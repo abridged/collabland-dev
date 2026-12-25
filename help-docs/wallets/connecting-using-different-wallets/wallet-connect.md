@@ -3,7 +3,7 @@ sidebar_title: WalletConnect
 title: WalletConnect
 sidebar_position: 14
 ---
-import img1 from '@site/static/img/tutorial/wallets/wallet-connect.gif';
+import img1 from '@site/static/img/tutorial/wallets/wallet-connect.webp';
 
 :::note
 

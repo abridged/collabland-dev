@@ -5,7 +5,7 @@ title: Verify your wallet
 import styles from '../../src/css/custom.css'
 import img1 from '@site/static/img/tutorial/wallets/first-time-sign.png';
 import img2 from '@site/static/img/tutorial/wallets/verify-wallet.png';
-import img3 from '@site/static/img/tutorial/wallets/connect-first-time.gif';
+import img3 from '@site/static/img/tutorial/wallets/connect-first-time.webp';
 
 ### Verify a new wallet in a Discord community
 

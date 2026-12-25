@@ -3,7 +3,7 @@ sidebar_position: 1
 title: Add your server
 ---
 
-import img1 from '@site/static/img/tutorial/command-center/add-bot.gif';
+import img1 from '@site/static/img/tutorial/command-center/add-bot.webp';
 
 In order to add your server to the Command Center, follow these steps:
 

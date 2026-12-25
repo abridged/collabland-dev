@@ -3,7 +3,7 @@ sidebar_position: 5
 title: Gnosis Safe
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/gnosis-safe-connect.gif';
+import img1 from '@site/static/img/tutorial/wallets/gnosis-safe-connect.webp';
 
 Gnosis Safe is a smart contract wallet running on a number of blockchains that requires a minimum number of people to approve a transaction before it can occur (M-of-N).
 

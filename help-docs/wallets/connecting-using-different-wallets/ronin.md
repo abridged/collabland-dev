@@ -3,7 +3,7 @@ sidebar_position: 12
 title: Ronin
 ---
 
-import img1 from '@site/static/img/tutorial/wallets/ronin-verify.gif';
+import img1 from '@site/static/img/tutorial/wallets/ronin-verify.webp';
 
 Ronin Wallet is a non-custodial crypto wallet available as a browser extension and mobile app. Check out the [Ronin Wallet docs](https://docs.skymavis.com/docs/ronin-wallet) to learn more.
 
