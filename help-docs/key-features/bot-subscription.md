@@ -11,7 +11,7 @@ import img5 from '@site/static/img/discord-subscription-2.png';
 
 Scale with confidence with [Collab.Land Subscriptions](https://cc.collab.land) - the #1 token gating solution for mission-critical communities. Every plan ships with ETH Event Listener (real-time check), 24-hour balance checks, multi-wallet verification, support for [50+ blockchains and 35+ wallets](/help-docs/key-features/supported-blockchains-wallets) (including Delegate, OpenSea, and WalletConnect V2), plus standard support for admins and members.
 
-Premium = extra firepower. Upgrade for PRO miniapps, staking contract support, Solana Event Listener (real-time check), priority support, [SmartTag](/help-docs/key-features/smarttag), admin-initiated balance checks, a custom AI quiz agent, personalized features, and more.
+Premium = extra firepower. Upgrade for PRO miniapps, staking contract support, Solana Event Listener (real-time check), priority support, admin-initiated balance checks, a custom AI quiz agent, personalized features, and more.
 
 - Manage subscriptions in the [Collab.Land Command Center](https://cc.collab.land)
 
@@ -78,7 +78,6 @@ If you’re seeing pending members, it’s a sign your community is growing. Adj
 | Priority Support                                       | ✗           | ✗         | ✓           | ✓             | ✓         | ✓              |
 | PRO miniapp bundle                                     | ✗           | ✗         | ✓           | ✓             | ✓         | ✓              |
 | Staking Contract Support                               | ✗           | ✗         | ✓           | ✓             | ✓         | ✓              |
-| SmartTag Included (Add-on available for other plans)   | ✗           | ✗         | ✗           | ✓             | ✓         | ✓              |
 | Solana Event Listener / Real-time Check                | ✗           | ✗         | ✗           | ✓             | ✓         | ✓              |
 | “Admin-initiated” Balance Checks                       | ✗           | ✗         | ✗           | Up to 5/mo    | Up to 5/mo| Upon Request   |
 | Opt-out of Community Messages                          | ✗           | ✗         | ✗           | ✓             | ✓         | ✓              |
