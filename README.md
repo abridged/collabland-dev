@@ -11,7 +11,7 @@ images and other static files in `static/` (served from `/`).
 
 ## Local development
 
-Use Node 20 (`.nvmrc`) and yarn 1, pinned by `packageManager` in `package.json`
+Use Node 22 (`.nvmrc`) and yarn 1, pinned by `packageManager` in `package.json`
 (`yarn.lock` is a yarn 1 lockfile; yarn 4 fails on it).
 
 ```sh
