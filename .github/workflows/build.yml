@@ -1,0 +1,28 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      # yarn 4.9.1 from package.json "packageManager"
+      - run: corepack enable
+      - run: yarn install --immutable
+      # Fails on broken links (onBrokenLinks: 'throw' in docusaurus.config.js).
+      - run: yarn build

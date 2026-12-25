@@ -1,7 +1,6 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-require('dotenv').config();
 const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 
 /** @type {import('@docusaurus/types').Config} */
@@ -11,14 +10,12 @@ const config = {
     'Collab.Land is the trusted platform for token gated access and community management in Web3. Here you\'ll find everything you need to verify wallets, manage roles, and connect your community - securely and efficiently.',
   url: 'https://docs.collab.land',
   baseUrl: '/',
-  onBrokenLinks: 'warn',
-  onBrokenMarkdownLinks: 'warn',
+  onBrokenLinks: 'throw',
+  onBrokenMarkdownLinks: 'throw',
   favicon: 'img/favicon.ico',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Abridged', // Usually your GitHub org/user name.
-  projectName: 'CollabLand', // Usually your repo name.
+  organizationName: 'abridged',
+  projectName: 'collabland-dev',
 
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
@@ -59,16 +56,6 @@ const config = {
   ],
 
   plugins: [
-    // [
-    //   'content-docs',
-    //   {
-    //     id: 'proposals',
-    //     path: 'proposals',
-    //     routeBasePath: 'proposals',
-    //     sidebarPath: require.resolve('./sidebars-proposals.js'),
-    //     // ... other options
-    //   },
-    // ],
     [
       '@docusaurus/plugin-google-gtag',
       {
@@ -101,16 +88,6 @@ const config = {
         // ... other options
       },
     ],
-    // [
-    //   'content-docs',
-    //   {
-    //     id: 'tutorials',
-    //     path: 'tutorials',
-    //     routeBasePath: 'tutorials',
-    //     sidebarPath: require.resolve('./sidebars-tutorials.js'),
-    //     // ... other options
-    //   },
-    // ],
   ],
 
   themeConfig:
@@ -128,24 +105,12 @@ const config = {
           src: 'img/logo1.svg',
         },
         items: [
-          // {
-          //   type: 'doc',
-          //   docId: 'intro',
-          //   position: 'left',
-          //   label: 'Developers',
-          // },
           {
             to: '/help-docs/intro',
             label: 'Members & Admins',
             activeBaseRegex: `/help-docs/`,
             position: 'left',
           },
-          // {
-          //   to: '/blog',
-          //   label: 'Blog',
-          //   activeBaseRegex: `/blog/`,
-          //   position: 'left',
-          // },
         ],
       },
       footer: {
