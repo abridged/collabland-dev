@@ -1,3 +1,13 @@
 /apis/* / 404
 /apis / 404
 
+# Pages for retired features (SmartTag, POAP, Sobol, Rarimo Proof of Humanity)
+/help-docs/key-features/smarttag /help-docs/intro/ 301
+/help-docs/key-features/smarttag/ /help-docs/intro/ 301
+/help-docs/miniapps/apps/poap /help-docs/miniapps/ 301
+/help-docs/miniapps/apps/poap/ /help-docs/miniapps/ 301
+/help-docs/miniapps/apps/sobol /help-docs/miniapps/ 301
+/help-docs/miniapps/apps/sobol/ /help-docs/miniapps/ 301
+/help-docs/miniapps/apps/rarimo-poh /help-docs/miniapps/ 301
+/help-docs/miniapps/apps/rarimo-poh/ /help-docs/miniapps/ 301
+
